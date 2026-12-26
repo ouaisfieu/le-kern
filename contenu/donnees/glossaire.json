@@ -1,0 +1,147 @@
+[
+ {
+  "mot": "Affaires courantes",
+  "sens": "Période où un gouvernement démissionnaire se limite au quotidien, aux dossiers engagés et aux urgences.",
+  "art": "affaires-courantes"
+ },
+ {
+  "mot": "Arizona",
+  "sens": "Surnom de la coalition N-VA, MR, Les Engagés, Vooruit et CD&V, au pouvoir depuis février 2025.",
+  "art": "kern-arizona"
+ },
+ {
+  "mot": "Arrêté royal",
+  "sens": "Acte du pouvoir exécutif signé par le Roi et contresigné par au moins un ministre.",
+  "art": "arretes-royaux"
+ },
+ {
+  "mot": "Cabinet ministériel",
+  "sens": "Équipe de collaborateurs personnels d'un ministre. Au fédéral, on parle aussi de cellules stratégiques.",
+  "art": "groupes-intercabinets"
+ },
+ {
+  "mot": "Comité de concertation",
+  "sens": "Lieu de rencontre et de règlement des conflits entre l'État fédéral, les Régions et les Communautés.",
+  "art": "entites-federees"
+ },
+ {
+  "mot": "Conclave",
+  "sens": "Négociation longue et à huis clos, souvent budgétaire, dont on ne veut sortir qu'avec un accord.",
+  "art": "crise-2026"
+ },
+ {
+  "mot": "Conseil de cabinet",
+  "sens": "Ancienne appellation courante de la réunion des ministres, sans le Roi.",
+  "art": "origines"
+ },
+ {
+  "mot": "Conseil des ministres",
+  "sens": "Organe constitutionnel qui réunit le Premier ministre et les ministres, quinze au plus.",
+  "art": "conseil-des-ministres"
+ },
+ {
+  "mot": "Considérant",
+  "sens": "Paragraphe d'introduction qui motive un arrêté. Certains citent une réunion du kern.",
+  "art": "statut-juridique"
+ },
+ {
+  "mot": "Consensus",
+  "sens": "Mode de décision sans vote : on conclut quand plus personne ne s'oppose.",
+  "art": "consensus"
+ },
+ {
+  "mot": "DAB",
+  "sens": "Réunion hebdomadaire des chefs de cabinet qui prépare le kern et le Conseil des ministres.",
+  "art": "dab"
+ },
+ {
+  "mot": "Démocratie consociative",
+  "sens": "Modèle politique où une société divisée se gouverne par le compromis entre dirigeants de chaque groupe.",
+  "art": "justifications"
+ },
+ {
+  "mot": "Douzièmes provisoires",
+  "sens": "Crédits mensuels qui permettent à l'État de fonctionner sans budget voté.",
+  "art": "crise-2026"
+ },
+ {
+  "mot": "Groupe intercabinets (GTI, IKW)",
+  "sens": "Réunion de collaborateurs de plusieurs ministres pour négocier un texte.",
+  "art": "groupes-intercabinets"
+ },
+ {
+  "mot": "Kern",
+  "sens": "Comité restreint qui réunit le Premier ministre et les vice-Premiers ministres.",
+  "art": "kern"
+ },
+ {
+  "mot": "Lambermont",
+  "sens": "Résidence officielle à Bruxelles, où se tiennent certaines négociations.",
+  "art": "lieux"
+ },
+ {
+  "mot": "Motion de méfiance constructive",
+  "sens": "Vote par lequel la Chambre renverse le gouvernement en proposant un nouveau Premier ministre.",
+  "art": "controle-parlementaire"
+ },
+ {
+  "mot": "Notification",
+  "sens": "Relevé officiel d'une décision du Conseil des ministres.",
+  "art": "notification"
+ },
+ {
+  "mot": "Organe de fait",
+  "sens": "Instance qui existe dans la pratique, sans texte pour la fonder.",
+  "art": "statut-juridique"
+ },
+ {
+  "mot": "Parité linguistique",
+  "sens": "Nombre égal de ministres francophones et néerlandophones au Conseil des ministres.",
+  "art": "equilibre-linguistique"
+ },
+ {
+  "mot": "Particratie",
+  "sens": "Système où les partis dominent les institutions.",
+  "art": "particratie"
+ },
+ {
+  "mot": "Pouvoirs spéciaux",
+  "sens": "Habilitation temporaire donnée au gouvernement pour agir par arrêté dans des matières réservées à la loi.",
+  "art": "super-kern"
+ },
+ {
+  "mot": "Pré-kern",
+  "sens": "Concertation préalable entre une partie des membres du kern.",
+  "art": "noms-du-kern"
+ },
+ {
+  "mot": "Présidentocratie",
+  "sens": "Terme critique visant le pouvoir des présidents de parti.",
+  "art": "particratie"
+ },
+ {
+  "mot": "Question de gouvernement",
+  "sens": "Sujet dont un parti fait une condition de son maintien dans la coalition.",
+  "art": "consensus"
+ },
+ {
+  "mot": "Seize (le)",
+  "sens": "Le 16, rue de la Loi, et par extension la fonction de Premier ministre.",
+  "art": "lieux"
+ },
+ {
+  "mot": "Super-kern",
+  "sens": "Kern élargi à d'autres partis pendant la crise sanitaire de 2020.",
+  "art": "super-kern"
+ },
+ {
+  "mot": "Vice-Premier ministre",
+  "sens": "Chef de file de son parti au gouvernement fédéral, membre du kern.",
+  "art": "vice-premier-ministre"
+ },
+ {
+  "mot": "Vivaldi",
+  "sens": "Surnom de la coalition de sept partis dirigée par Alexander De Croo de 2020 à 2025.",
+  "art": "kern-vivaldi"
+ }
+]
