@@ -1,0 +1,1178 @@
+{
+ "femmes": [
+  "Laurette Onkelinx",
+  "Isabelle Durant",
+  "Freya Van den Bossche",
+  "Joëlle Milquet",
+  "Sophie Wilmès",
+  "Petra De Sutter"
+ ],
+ "gouvernements": [
+  {
+   "id": "lefevre",
+   "nom": "Lefèvre",
+   "de": "1961-04-25",
+   "a": "1965-07-28",
+   "pm": {
+    "nom": "Théo Lefèvre",
+    "parti": "CVP",
+    "l": "NL"
+   },
+   "vpm": [
+    {
+     "nom": "Paul-Henri Spaak",
+     "parti": "PSB",
+     "l": "FR"
+    }
+   ],
+   "note": "Premier gouvernement avec un vice-Premier ministre en titre. Le Cabinet de politique générale créé en 1961 comptait dix ministres."
+  },
+  {
+   "id": "harmel",
+   "nom": "Harmel",
+   "de": "1965-07-28",
+   "a": "1966-03-19",
+   "pm": {
+    "nom": "Pierre Harmel",
+    "parti": "PSC",
+    "l": "FR"
+   },
+   "vpm": [
+    {
+     "nom": "Antoon Spinoy",
+     "parti": "BSP",
+     "l": "NL"
+    }
+   ],
+   "note": "Le Comité de coordination politique comptait six membres. Antoon Spinoy manque dans la base Belelite ; il est repris de Wikipédia."
+  },
+  {
+   "id": "vdb1",
+   "nom": "Vanden Boeynants I",
+   "de": "1966-03-19",
+   "a": "1968-06-17",
+   "pm": {
+    "nom": "Paul Vanden Boeynants",
+    "parti": "PSC",
+    "l": "FR"
+   },
+   "vpm": [
+    {
+     "nom": "Willy De Clercq",
+     "parti": "PVV",
+     "l": "NL"
+    }
+   ],
+   "note": "L'arrêté royal du 12 avril 1966 crée le Kernkabinet : le Premier ministre et six membres."
+  },
+  {
+   "id": "eyskens4",
+   "nom": "G. Eyskens IV",
+   "de": "1968-06-17",
+   "a": "1972-01-21",
+   "pm": {
+    "nom": "Gaston Eyskens",
+    "parti": "CVP",
+    "l": "NL"
+   },
+   "vpm": [
+    {
+     "nom": "Joseph-Jean Merlot",
+     "parti": "PSB",
+     "l": "FR",
+     "a": "1969-01-21"
+    },
+    {
+     "nom": "André Cools",
+     "parti": "PSB",
+     "l": "FR",
+     "de": "1969-01-27"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "eyskens5",
+   "nom": "G. Eyskens V",
+   "de": "1972-01-21",
+   "a": "1973-01-26",
+   "pm": {
+    "nom": "Gaston Eyskens",
+    "parti": "CVP",
+    "l": "NL"
+   },
+   "vpm": [
+    {
+     "nom": "André Cools",
+     "parti": "PSB",
+     "l": "FR"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "leburton",
+   "nom": "Leburton",
+   "de": "1973-01-26",
+   "a": "1974-04-25",
+   "pm": {
+    "nom": "Edmond Leburton",
+    "parti": "PSB",
+    "l": "FR"
+   },
+   "vpm": [
+    {
+     "nom": "Leo Tindemans",
+     "parti": "CVP",
+     "l": "NL"
+    },
+    {
+     "nom": "Willy De Clercq",
+     "parti": "PVV",
+     "l": "NL"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "tindemans",
+   "nom": "Tindemans I à III",
+   "de": "1974-04-25",
+   "a": "1977-06-03",
+   "pm": {
+    "nom": "Leo Tindemans",
+    "parti": "CVP",
+    "l": "NL"
+   },
+   "vpm": [],
+   "note": "Aucun vice-Premier ministre. Un comité restreint continue pourtant de se réunir."
+  },
+  {
+   "id": "tindemans4",
+   "nom": "Tindemans IV",
+   "de": "1977-06-03",
+   "a": "1978-10-20",
+   "pm": {
+    "nom": "Leo Tindemans",
+    "parti": "CVP",
+    "l": "NL"
+   },
+   "vpm": [
+    {
+     "nom": "Léon Hurez",
+     "parti": "PSB",
+     "l": "FR"
+    },
+    {
+     "nom": "Paul Vanden Boeynants",
+     "parti": "PSC",
+     "l": "FR"
+    }
+   ],
+   "note": "Le comité restreint comptait alors une dizaine de membres, au-delà des vice-Premiers ministres."
+  },
+  {
+   "id": "vdb2",
+   "nom": "Vanden Boeynants II",
+   "de": "1978-10-20",
+   "a": "1979-04-03",
+   "pm": {
+    "nom": "Paul Vanden Boeynants",
+    "parti": "PSC",
+    "l": "FR"
+   },
+   "vpm": [
+    {
+     "nom": "Léon Hurez",
+     "parti": "PS",
+     "l": "FR"
+    },
+    {
+     "nom": "Renaat Van Elslande",
+     "parti": "CVP",
+     "l": "NL"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "martens1",
+   "nom": "Martens I",
+   "de": "1979-04-03",
+   "a": "1980-01-23",
+   "pm": {
+    "nom": "Wilfried Martens",
+    "parti": "CVP",
+    "l": "NL"
+   },
+   "vpm": [
+    {
+     "nom": "Paul Vanden Boeynants",
+     "parti": "PSC",
+     "l": "FR",
+     "a": "1979-10-15"
+    },
+    {
+     "nom": "Willy Claes",
+     "parti": "SP",
+     "l": "NL"
+    },
+    {
+     "nom": "Guy Spitaels",
+     "parti": "PS",
+     "l": "FR"
+    },
+    {
+     "nom": "José Desmarets",
+     "parti": "PSC",
+     "l": "FR",
+     "de": "1979-10-15"
+    }
+   ],
+   "note": "Date de départ de Paul Vanden Boeynants : octobre 1979 selon Belelite, janvier 1980 selon Wikipédia."
+  },
+  {
+   "id": "martens2",
+   "nom": "Martens II",
+   "de": "1980-01-23",
+   "a": "1980-05-18",
+   "pm": {
+    "nom": "Wilfried Martens",
+    "parti": "CVP",
+    "l": "NL"
+   },
+   "vpm": [
+    {
+     "nom": "José Desmarets",
+     "parti": "PSC",
+     "l": "FR"
+    },
+    {
+     "nom": "Willy Claes",
+     "parti": "SP",
+     "l": "NL"
+    },
+    {
+     "nom": "Guy Spitaels",
+     "parti": "PS",
+     "l": "FR"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "martens3",
+   "nom": "Martens III",
+   "de": "1980-05-18",
+   "a": "1980-10-22",
+   "pm": {
+    "nom": "Wilfried Martens",
+    "parti": "CVP",
+    "l": "NL"
+   },
+   "vpm": [
+    {
+     "nom": "Guy Spitaels",
+     "parti": "PS",
+     "l": "FR"
+    },
+    {
+     "nom": "Herman Vanderpoorten",
+     "parti": "PVV",
+     "l": "NL"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "martens4",
+   "nom": "Martens IV",
+   "de": "1980-10-22",
+   "a": "1981-04-06",
+   "pm": {
+    "nom": "Wilfried Martens",
+    "parti": "CVP",
+    "l": "NL"
+   },
+   "vpm": [
+    {
+     "nom": "Guy Spitaels",
+     "parti": "PS",
+     "l": "FR",
+     "a": "1981-02-26"
+    },
+    {
+     "nom": "Willy Claes",
+     "parti": "SP",
+     "l": "NL"
+    },
+    {
+     "nom": "José Desmarets",
+     "parti": "PSC",
+     "l": "FR"
+    },
+    {
+     "nom": "Guy Mathot",
+     "parti": "PS",
+     "l": "FR",
+     "de": "1981-02-26"
+    }
+   ],
+   "note": "Le kern se resserre autour des vice-Premiers ministres."
+  },
+  {
+   "id": "meyskens",
+   "nom": "M. Eyskens",
+   "de": "1981-04-06",
+   "a": "1981-12-17",
+   "pm": {
+    "nom": "Mark Eyskens",
+    "parti": "CVP",
+    "l": "NL"
+   },
+   "vpm": [
+    {
+     "nom": "Guy Mathot",
+     "parti": "PS",
+     "l": "FR"
+    },
+    {
+     "nom": "Willy Claes",
+     "parti": "SP",
+     "l": "NL"
+    },
+    {
+     "nom": "José Desmarets",
+     "parti": "PSC",
+     "l": "FR"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "martens5",
+   "nom": "Martens V",
+   "de": "1981-12-17",
+   "a": "1985-11-28",
+   "pm": {
+    "nom": "Wilfried Martens",
+    "parti": "CVP",
+    "l": "NL"
+   },
+   "vpm": [
+    {
+     "nom": "Jean Gol",
+     "parti": "PRL",
+     "l": "FR"
+    },
+    {
+     "nom": "Willy De Clercq",
+     "parti": "PVV",
+     "l": "NL",
+     "a": "1985-01-06"
+    },
+    {
+     "nom": "Charles-Ferdinand Nothomb",
+     "parti": "PSC",
+     "l": "FR"
+    },
+    {
+     "nom": "Frans Grootjans",
+     "parti": "PVV",
+     "l": "NL",
+     "de": "1985-01-06"
+    }
+   ],
+   "note": "L'existence d'un kern formel sous Martens V est discutée."
+  },
+  {
+   "id": "martens6",
+   "nom": "Martens VI",
+   "de": "1985-11-28",
+   "a": "1987-10-21",
+   "pm": {
+    "nom": "Wilfried Martens",
+    "parti": "CVP",
+    "l": "NL"
+   },
+   "vpm": [
+    {
+     "nom": "Jean Gol",
+     "parti": "PRL",
+     "l": "FR"
+    },
+    {
+     "nom": "Charles-Ferdinand Nothomb",
+     "parti": "PSC",
+     "l": "FR",
+     "a": "1986-10-18"
+    },
+    {
+     "nom": "Guy Verhofstadt",
+     "parti": "PVV",
+     "l": "NL"
+    },
+    {
+     "nom": "Philippe Maystadt",
+     "parti": "PSC",
+     "l": "FR",
+     "de": "1986-10-18"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "martens7",
+   "nom": "Martens VII",
+   "de": "1987-10-21",
+   "a": "1988-05-09",
+   "pm": {
+    "nom": "Wilfried Martens",
+    "parti": "CVP",
+    "l": "NL"
+   },
+   "vpm": [
+    {
+     "nom": "Jean Gol",
+     "parti": "PRL",
+     "l": "FR"
+    },
+    {
+     "nom": "Guy Verhofstadt",
+     "parti": "PVV",
+     "l": "NL"
+    },
+    {
+     "nom": "Philippe Maystadt",
+     "parti": "PSC",
+     "l": "FR"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "martens8",
+   "nom": "Martens VIII",
+   "de": "1988-05-09",
+   "a": "1991-09-29",
+   "pm": {
+    "nom": "Wilfried Martens",
+    "parti": "CVP",
+    "l": "NL"
+   },
+   "vpm": [
+    {
+     "nom": "Philippe Moureaux",
+     "parti": "PS",
+     "l": "FR"
+    },
+    {
+     "nom": "Willy Claes",
+     "parti": "SP",
+     "l": "NL"
+    },
+    {
+     "nom": "Jean-Luc Dehaene",
+     "parti": "CVP",
+     "l": "NL"
+    },
+    {
+     "nom": "Melchior Wathelet (père)",
+     "parti": "PSC",
+     "l": "FR"
+    },
+    {
+     "nom": "Hugo Schiltz",
+     "parti": "VU",
+     "l": "NL"
+    }
+   ],
+   "note": "Pour la première fois, le parti du Premier ministre a aussi un vice-Premier ministre en titre."
+  },
+  {
+   "id": "martens9",
+   "nom": "Martens IX",
+   "de": "1991-09-29",
+   "a": "1992-03-07",
+   "pm": {
+    "nom": "Wilfried Martens",
+    "parti": "CVP",
+    "l": "NL"
+   },
+   "vpm": [
+    {
+     "nom": "Philippe Moureaux",
+     "parti": "PS",
+     "l": "FR"
+    },
+    {
+     "nom": "Willy Claes",
+     "parti": "SP",
+     "l": "NL"
+    },
+    {
+     "nom": "Jean-Luc Dehaene",
+     "parti": "CVP",
+     "l": "NL"
+    },
+    {
+     "nom": "Melchior Wathelet (père)",
+     "parti": "PSC",
+     "l": "FR"
+    }
+   ],
+   "note": "Jean-Luc Dehaene figure dans la base Belelite, pas dans la liste de Wikipédia."
+  },
+  {
+   "id": "dehaene1",
+   "nom": "Dehaene I",
+   "de": "1992-03-07",
+   "a": "1995-06-23",
+   "pm": {
+    "nom": "Jean-Luc Dehaene",
+    "parti": "CVP",
+    "l": "NL"
+   },
+   "vpm": [
+    {
+     "nom": "Guy Coëme",
+     "parti": "PS",
+     "l": "FR",
+     "a": "1994-01-21"
+    },
+    {
+     "nom": "Willy Claes",
+     "parti": "SP",
+     "l": "NL",
+     "a": "1994-10-10"
+    },
+    {
+     "nom": "Melchior Wathelet (père)",
+     "parti": "PSC",
+     "l": "FR"
+    },
+    {
+     "nom": "Herman Van Rompuy",
+     "parti": "CVP",
+     "l": "NL",
+     "de": "1993-09-05"
+    },
+    {
+     "nom": "Elio Di Rupo",
+     "parti": "PS",
+     "l": "FR",
+     "de": "1994-01-23"
+    },
+    {
+     "nom": "Frank Vandenbroucke",
+     "parti": "SP",
+     "l": "NL",
+     "de": "1994-10-10",
+     "a": "1995-03-22"
+    },
+    {
+     "nom": "Johan Vande Lanotte",
+     "parti": "SP",
+     "l": "NL",
+     "de": "1995-03-22"
+    }
+   ],
+   "note": "Wikipédia cite Erik Derycke, et non Johan Vande Lanotte, pour la période du 22 mars au 23 juin 1995."
+  },
+  {
+   "id": "dehaene2",
+   "nom": "Dehaene II",
+   "de": "1995-06-23",
+   "a": "1999-07-12",
+   "pm": {
+    "nom": "Jean-Luc Dehaene",
+    "parti": "CVP",
+    "l": "NL"
+   },
+   "vpm": [
+    {
+     "nom": "Elio Di Rupo",
+     "parti": "PS",
+     "l": "FR"
+    },
+    {
+     "nom": "Johan Vande Lanotte",
+     "parti": "SP",
+     "l": "NL",
+     "a": "1998-04-24"
+    },
+    {
+     "nom": "Melchior Wathelet (père)",
+     "parti": "PSC",
+     "l": "FR",
+     "a": "1995-09-03"
+    },
+    {
+     "nom": "Herman Van Rompuy",
+     "parti": "CVP",
+     "l": "NL"
+    },
+    {
+     "nom": "Philippe Maystadt",
+     "parti": "PSC",
+     "l": "FR",
+     "de": "1995-09-03",
+     "a": "1998-06-19"
+    },
+    {
+     "nom": "Louis Tobback",
+     "parti": "SP",
+     "l": "NL",
+     "de": "1998-04-24",
+     "a": "1998-09-26"
+    },
+    {
+     "nom": "Jean-Pol Poncelet",
+     "parti": "PSC",
+     "l": "FR",
+     "de": "1998-06-19"
+    },
+    {
+     "nom": "Luc Van den Bossche",
+     "parti": "SP",
+     "l": "NL",
+     "de": "1998-09-26"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "verhofstadt1",
+   "nom": "Verhofstadt I",
+   "de": "1999-07-12",
+   "a": "2003-07-12",
+   "pm": {
+    "nom": "Guy Verhofstadt",
+    "parti": "VLD",
+    "l": "NL"
+   },
+   "vpm": [
+    {
+     "nom": "Laurette Onkelinx",
+     "parti": "PS",
+     "l": "FR"
+    },
+    {
+     "nom": "Louis Michel",
+     "parti": "PRL",
+     "l": "FR"
+    },
+    {
+     "nom": "Johan Vande Lanotte",
+     "parti": "SP",
+     "l": "NL"
+    },
+    {
+     "nom": "Isabelle Durant",
+     "parti": "Ecolo",
+     "l": "FR",
+     "a": "2003-05-05"
+    }
+   ],
+   "note": "Magda Aelvoet (Agalev) et Rik Daems (VLD) siégeaient aussi au kern, sans le titre de vice-Premier ministre."
+  },
+  {
+   "id": "verhofstadt2",
+   "nom": "Verhofstadt II",
+   "de": "2003-07-12",
+   "a": "2007-12-21",
+   "pm": {
+    "nom": "Guy Verhofstadt",
+    "parti": "VLD",
+    "l": "NL"
+   },
+   "vpm": [
+    {
+     "nom": "Laurette Onkelinx",
+     "parti": "PS",
+     "l": "FR"
+    },
+    {
+     "nom": "Louis Michel",
+     "parti": "MR",
+     "l": "FR",
+     "a": "2004-07-18"
+    },
+    {
+     "nom": "Johan Vande Lanotte",
+     "parti": "sp.a",
+     "l": "NL",
+     "a": "2005-10-17"
+    },
+    {
+     "nom": "Patrick Dewael",
+     "parti": "VLD",
+     "l": "NL"
+    },
+    {
+     "nom": "Didier Reynders",
+     "parti": "MR",
+     "l": "FR",
+     "de": "2004-07-18"
+    },
+    {
+     "nom": "Freya Van den Bossche",
+     "parti": "sp.a",
+     "l": "NL",
+     "de": "2005-10-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "verhofstadt3",
+   "nom": "Verhofstadt III",
+   "de": "2007-12-21",
+   "a": "2008-03-20",
+   "pm": {
+    "nom": "Guy Verhofstadt",
+    "parti": "Open VLD",
+    "l": "NL"
+   },
+   "vpm": [
+    {
+     "nom": "Didier Reynders",
+     "parti": "MR",
+     "l": "FR"
+    },
+    {
+     "nom": "Yves Leterme",
+     "parti": "CD&V",
+     "l": "NL"
+    }
+   ],
+   "note": "Gouvernement intérimaire."
+  },
+  {
+   "id": "leterme1",
+   "nom": "Leterme I",
+   "de": "2008-03-20",
+   "a": "2008-12-30",
+   "pm": {
+    "nom": "Yves Leterme",
+    "parti": "CD&V",
+    "l": "NL"
+   },
+   "vpm": [
+    {
+     "nom": "Didier Reynders",
+     "parti": "MR",
+     "l": "FR"
+    },
+    {
+     "nom": "Laurette Onkelinx",
+     "parti": "PS",
+     "l": "FR"
+    },
+    {
+     "nom": "Patrick Dewael",
+     "parti": "Open VLD",
+     "l": "NL"
+    },
+    {
+     "nom": "Jo Vandeurzen",
+     "parti": "CD&V",
+     "l": "NL"
+    },
+    {
+     "nom": "Joëlle Milquet",
+     "parti": "cdH",
+     "l": "FR"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "vanrompuy",
+   "nom": "Van Rompuy",
+   "de": "2008-12-30",
+   "a": "2009-11-25",
+   "pm": {
+    "nom": "Herman Van Rompuy",
+    "parti": "CD&V",
+    "l": "NL"
+   },
+   "vpm": [
+    {
+     "nom": "Didier Reynders",
+     "parti": "MR",
+     "l": "FR"
+    },
+    {
+     "nom": "Laurette Onkelinx",
+     "parti": "PS",
+     "l": "FR"
+    },
+    {
+     "nom": "Karel De Gucht",
+     "parti": "Open VLD",
+     "l": "NL",
+     "a": "2009-07-17"
+    },
+    {
+     "nom": "Steven Vanackere",
+     "parti": "CD&V",
+     "l": "NL"
+    },
+    {
+     "nom": "Joëlle Milquet",
+     "parti": "cdH",
+     "l": "FR"
+    },
+    {
+     "nom": "Guy Vanhengel",
+     "parti": "Open VLD",
+     "l": "NL",
+     "de": "2009-07-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "leterme2",
+   "nom": "Leterme II",
+   "de": "2009-11-25",
+   "a": "2011-12-05",
+   "pm": {
+    "nom": "Yves Leterme",
+    "parti": "CD&V",
+    "l": "NL"
+   },
+   "vpm": [
+    {
+     "nom": "Didier Reynders",
+     "parti": "MR",
+     "l": "FR"
+    },
+    {
+     "nom": "Laurette Onkelinx",
+     "parti": "PS",
+     "l": "FR"
+    },
+    {
+     "nom": "Steven Vanackere",
+     "parti": "CD&V",
+     "l": "NL"
+    },
+    {
+     "nom": "Joëlle Milquet",
+     "parti": "cdH",
+     "l": "FR"
+    },
+    {
+     "nom": "Guy Vanhengel",
+     "parti": "Open VLD",
+     "l": "NL"
+    }
+   ],
+   "note": "En affaires courantes pendant la plus grande partie de son existence."
+  },
+  {
+   "id": "dirupo",
+   "nom": "Di Rupo",
+   "de": "2011-12-05",
+   "a": "2014-10-11",
+   "pm": {
+    "nom": "Elio Di Rupo",
+    "parti": "PS",
+    "l": "FR"
+   },
+   "vpm": [
+    {
+     "nom": "Steven Vanackere",
+     "parti": "CD&V",
+     "l": "NL",
+     "a": "2013-03-05"
+    },
+    {
+     "nom": "Didier Reynders",
+     "parti": "MR",
+     "l": "FR"
+    },
+    {
+     "nom": "Johan Vande Lanotte",
+     "parti": "sp.a",
+     "l": "NL"
+    },
+    {
+     "nom": "Vincent Van Quickenborne",
+     "parti": "Open VLD",
+     "l": "NL",
+     "a": "2012-10-18"
+    },
+    {
+     "nom": "Joëlle Milquet",
+     "parti": "cdH",
+     "l": "FR",
+     "a": "2014-07-22"
+    },
+    {
+     "nom": "Laurette Onkelinx",
+     "parti": "PS",
+     "l": "FR"
+    },
+    {
+     "nom": "Alexander De Croo",
+     "parti": "Open VLD",
+     "l": "NL",
+     "de": "2012-10-18"
+    },
+    {
+     "nom": "Pieter De Crem",
+     "parti": "CD&V",
+     "l": "NL",
+     "de": "2013-03-05"
+    },
+    {
+     "nom": "Melchior Wathelet (fils)",
+     "parti": "cdH",
+     "l": "FR",
+     "de": "2014-07-22"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "michel1",
+   "nom": "Michel I",
+   "de": "2014-10-11",
+   "a": "2018-12-09",
+   "pm": {
+    "nom": "Charles Michel",
+    "parti": "MR",
+    "l": "FR"
+   },
+   "vpm": [
+    {
+     "nom": "Kris Peeters",
+     "parti": "CD&V",
+     "l": "NL"
+    },
+    {
+     "nom": "Jan Jambon",
+     "parti": "N-VA",
+     "l": "NL"
+    },
+    {
+     "nom": "Alexander De Croo",
+     "parti": "Open VLD",
+     "l": "NL"
+    },
+    {
+     "nom": "Didier Reynders",
+     "parti": "MR",
+     "l": "FR"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "michel2",
+   "nom": "Michel II",
+   "de": "2018-12-09",
+   "a": "2019-10-27",
+   "pm": {
+    "nom": "Charles Michel",
+    "parti": "MR",
+    "l": "FR"
+   },
+   "vpm": [
+    {
+     "nom": "Kris Peeters",
+     "parti": "CD&V",
+     "l": "NL",
+     "a": "2019-07-01"
+    },
+    {
+     "nom": "Didier Reynders",
+     "parti": "MR",
+     "l": "FR"
+    },
+    {
+     "nom": "Alexander De Croo",
+     "parti": "Open VLD",
+     "l": "NL"
+    },
+    {
+     "nom": "Koen Geens",
+     "parti": "CD&V",
+     "l": "NL",
+     "de": "2019-07-01"
+    }
+   ],
+   "note": "La N-VA a quitté la coalition."
+  },
+  {
+   "id": "wilmes1",
+   "nom": "Wilmès I",
+   "de": "2019-10-27",
+   "a": "2020-03-17",
+   "pm": {
+    "nom": "Sophie Wilmès",
+    "parti": "MR",
+    "l": "FR"
+   },
+   "vpm": [
+    {
+     "nom": "Didier Reynders",
+     "parti": "MR",
+     "l": "FR",
+     "a": "2019-11-30"
+    },
+    {
+     "nom": "Alexander De Croo",
+     "parti": "Open VLD",
+     "l": "NL"
+    },
+    {
+     "nom": "Koen Geens",
+     "parti": "CD&V",
+     "l": "NL"
+    },
+    {
+     "nom": "David Clarinval",
+     "parti": "MR",
+     "l": "FR",
+     "de": "2019-11-30"
+    }
+   ],
+   "note": "Première femme à présider le kern."
+  },
+  {
+   "id": "wilmes2",
+   "nom": "Wilmès II",
+   "de": "2020-03-17",
+   "a": "2020-10-01",
+   "pm": {
+    "nom": "Sophie Wilmès",
+    "parti": "MR",
+    "l": "FR"
+   },
+   "vpm": [
+    {
+     "nom": "Koen Geens",
+     "parti": "CD&V",
+     "l": "NL"
+    },
+    {
+     "nom": "Alexander De Croo",
+     "parti": "Open VLD",
+     "l": "NL"
+    },
+    {
+     "nom": "David Clarinval",
+     "parti": "MR",
+     "l": "FR"
+    }
+   ],
+   "note": "Au printemps 2020, le kern s'élargit aux partis qui soutiennent les pouvoirs spéciaux : c'est le super-kern."
+  },
+  {
+   "id": "decroo",
+   "nom": "De Croo",
+   "de": "2020-10-01",
+   "a": "2025-02-03",
+   "pm": {
+    "nom": "Alexander De Croo",
+    "parti": "Open VLD",
+    "l": "NL"
+   },
+   "vpm": [
+    {
+     "nom": "Pierre-Yves Dermagne",
+     "parti": "PS",
+     "l": "FR"
+    },
+    {
+     "nom": "Sophie Wilmès",
+     "parti": "MR",
+     "l": "FR",
+     "a": "2022-07-15"
+    },
+    {
+     "nom": "Georges Gilkinet",
+     "parti": "Ecolo",
+     "l": "FR"
+    },
+    {
+     "nom": "Vincent Van Peteghem",
+     "parti": "CD&V",
+     "l": "NL"
+    },
+    {
+     "nom": "Frank Vandenbroucke",
+     "parti": "Vooruit",
+     "l": "NL"
+    },
+    {
+     "nom": "Petra De Sutter",
+     "parti": "Groen",
+     "l": "NL"
+    },
+    {
+     "nom": "Vincent Van Quickenborne",
+     "parti": "Open VLD",
+     "l": "NL",
+     "a": "2023-10-22"
+    },
+    {
+     "nom": "David Clarinval",
+     "parti": "MR",
+     "l": "FR",
+     "de": "2022-07-15"
+    },
+    {
+     "nom": "Paul Van Tigchelt",
+     "parti": "Open VLD",
+     "l": "NL",
+     "de": "2023-10-22"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "dewever",
+   "nom": "De Wever",
+   "de": "2025-02-03",
+   "a": null,
+   "pm": {
+    "nom": "Bart De Wever",
+    "parti": "N-VA",
+    "l": "NL"
+   },
+   "vpm": [
+    {
+     "nom": "David Clarinval",
+     "parti": "MR",
+     "l": "FR"
+    },
+    {
+     "nom": "Maxime Prévot",
+     "parti": "Les Engagés",
+     "l": "FR"
+    },
+    {
+     "nom": "Frank Vandenbroucke",
+     "parti": "Vooruit",
+     "l": "NL"
+    },
+    {
+     "nom": "Vincent Van Peteghem",
+     "parti": "CD&V",
+     "l": "NL"
+    },
+    {
+     "nom": "Jan Jambon",
+     "parti": "N-VA",
+     "l": "NL"
+    }
+   ],
+   "note": "En affaires courantes depuis le 12 décembre 2026."
+  }
+ ]
+}
